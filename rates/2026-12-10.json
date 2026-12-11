@@ -1,0 +1,15 @@
+{
+  "source": "TCMB",
+  "date": "2026-12-10",
+  "tcmbDate": "10.12.2026",
+  "bulletin": "2026/233",
+  "usd": {
+    "unit": 1,
+    "forexBuying": 51.0035,
+    "forexSelling": 51.0954,
+    "banknoteBuying": 50.9678,
+    "banknoteSelling": 51.172
+  },
+  "rateUsed": "forexBuying",
+  "usdTry": 51.0035
+}
